@@ -1,0 +1,55 @@
+.container{
+  padding:20px;
+}
+
+.product-form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.product-form input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.product-form button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.product-table{
+  width:100%;
+  background:white;
+  border-collapse:collapse;
+}
+
+.product-table th,
+.product-table td{
+  padding:15px;
+  border:1px solid #ddd;
+  text-align:center;
+}
+
+.low-stock{
+  color:red;
+  font-weight:bold;
+}
+
+.available{
+  color:green;
+}
+
+.delete-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:5px;
+  cursor:pointer;
+}
